@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conexão Campo e Cidade</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#e8f5e9,#f1f8e9);
+    color:#333;
+}
+
+/* CABEÇALHO */
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1200');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+header h1{
+    font-size:4rem;
+    animation:aparecer 2s ease;
+}
+
+header p{
+    font-size:1.5rem;
+    margin-top:15px;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+section{
+    padding:70px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.titulo h2{
+    color:#2e7d32;
+    font-size:2.5rem;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.5s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.card span{
+    font-size:50px;
+}
+
+.card h3{
+    margin:15px 0;
+    color:#2e7d32;
+}
+
+/* CONTADOR */
+
+.contador{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+}
+
+.numeros{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.numero{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+/* LINHA DO TEMPO */
+
+.timeline{
+    border-left:5px solid #2e7d32;
+    padding-left:30px;
+}
+
+.evento{
+    margin-bottom:30px;
+}
+
+.evento h3{
+    color:#2e7d32;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.botao{
+    display:inline-block;
+    margin-top:20px;
+    background:#4caf50;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:#2e7d32;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>🌱 Conexão Campo e Cidade</h1>
+        <p>Tecnologia, Sustentabilidade e Futuro para Todos</p>
+        <a href="#tecnologias" class="botao">Explorar</a>
+    </div>
+</header>
+
+<section>
+    <div class="titulo">
+        <h2>Por que Campo e Cidade Precisam Andar Juntos?</h2>
+    </div>
+
+    <p style="text-align:center; font-size:1.2rem;">
+        O campo produz alimentos, matérias-primas e energia.
+        A cidade desenvolve tecnologias, pesquisas e inovação.
+        Quando trabalham juntos, constroem um futuro mais sustentável.
+    </p>
+</section>
+
+<section id="tecnologias">
+    <div class="titulo">
+        <h2>🚜 Tecnologias que Transformam o Campo</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <span>🚁</span>
+            <h3>Drones</h3>
+            <p>Monitoram plantações e ajudam a combater pragas.</p>
+        </div>
+
+        <div class="card">
+            <span>📡</span>
+            <h3>Satélites</h3>
+            <p>Fornecem dados precisos sobre clima e solo.</p>
+        </div>
+
+        <div class="card">
+            <span>🤖</span>
+            <h3>Robótica</h3>
+            <p>Máquinas inteligentes aumentam a produtividade.</p>
+        </div>
+
+        <div class="card">
+            <span>💧</span>
+            <h3>Irrigação Inteligente</h3>
+            <p>Economiza água utilizando sensores modernos.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contador">
+
+    <h2>Impacto da Tecnologia</h2>
+
+    <br><br>
+
+    <div class="numeros">
+
+        <div>
+            <div class="numero" id="n1">0</div>
+            <p>% Economia de Água</p>
+        </div>
+
+        <div>
+            <div class="numero" id="n2">0</div>
+            <p>% Mais Produção</p>
+        </div>
+
+        <div>
+            <div class="numero" id="n3">0</div>
+            <p>% Sustentabilidade</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="titulo">
+        <h2>📖 Evolução do Campo</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="evento">
+            <h3>1950</h3>
+            <p>Predomínio do trabalho manual.</p>
+        </div>
+
+        <div class="evento">
+            <h3>2000</h3>
+            <p>Chegada da mecanização moderna.</p>
+        </div>
+
+        <div class="evento">
+            <h3>2026</h3>
+            <p>Agricultura digital e inteligência artificial.</p>
+        </div>
+
+        <div class="evento">
+            <h3>Futuro</h3>
+            <p>Produção sustentável conectando campo e cidade.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <h3>Projeto Agrinho 2026</h3>
+    <p>Construindo pontes entre o campo e a cidade através da tecnologia.</p>
+</footer>
+
+<script>
+
+function animar(id, max){
+    let valor = 0;
+
+    let intervalo = setInterval(() => {
+
+        valor++;
+
+        document.getElementById(id).innerHTML = valor;
+
+        if(valor >= max){
+            clearInterval(intervalo);
+        }
+
+    },20);
+}
+
+window.onload = () => {
+    animar("n1",70);
+    animar("n2",85);
+    animar("n3",100);
+};
+
+</script>
+
+</body>
+</html>
